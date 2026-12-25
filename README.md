@@ -29,6 +29,3 @@ A simple calculator built using Python.
 ```bash
 python calculator.py
 ```
-
-## Author
-My Python Learning Journey
