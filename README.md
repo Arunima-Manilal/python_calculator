@@ -1,6 +1,5 @@
 # Python Calculator
 
-## About
 A simple calculator built using Python.
 
 ## Features
